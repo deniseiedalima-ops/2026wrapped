@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruna — Welcome to English 2026</title>
+<style>
+@import url('/fonts/fonts.css');
+:root{--fg:#fff;--lime:#b7ff38;--pink:#ff5db1;--orange:#ff8b43;--blue:#66d9ff;--purple:#9a72ff}*{box-sizing:border-box}body{margin:0;background:#111;color:var(--fg);font-family:Nunito,Arial,Helvetica,sans-serif;overflow:hidden}.deck{width:100vw;height:100dvh;display:flex;align-items:center;justify-content:center}.story{position:relative;width:min(100vw,calc(100dvh * 9 / 16),480px);height:min(100dvh,calc(100vw * 16 / 9),850px);overflow:hidden;background:#111}@media(min-width:600px){.story{width:min(92dvh * 9 / 16,480px);height:min(92dvh,850px);border-radius:28px;box-shadow:0 25px 100px #0009}}.progress{display:flex;gap:5px;position:absolute;top:15px;left:15px;right:15px;z-index:20}.progress span{height:3px;border-radius:5px;background:#ffffff55;flex:1}.progress span.active,.progress span.done{background:#fff}.top{position:absolute;top:30px;left:22px;right:22px;display:flex;justify-content:space-between;z-index:10;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}.slide{position:absolute;inset:0;padding:75px 28px 85px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateX(35px) scale(.98);pointer-events:none;transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1)}.slide.active{opacity:1;transform:translateX(0) scale(1);pointer-events:auto;z-index:2}.kicker{font-size:13px;text-transform:uppercase;letter-spacing:2.3px;font-weight:800;margin-bottom:18px;opacity:.9}.big{font-size:clamp(54px,14vw,90px);line-height:.88;letter-spacing:-4px;font-weight:900}.headline{font-size:clamp(40px,10vw,65px);line-height:.94;letter-spacing:-2.8px;font-weight:900}.sub{font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.35;margin-top:20px!important;max-width:340px;font-weight:500}.small{font-family:Fraunces,Georgia,serif;font-size:15px;line-height:1.5;opacity:.9;margin-top:18px!important}.sticker{display:inline-flex;align-items:center;justify-content:center;border:2px solid currentColor;padding:9px 13px;border-radius:999px;font-weight:800;font-size:13px;transform:rotate(-5deg);margin:20px 0;width:max-content}.shape{position:absolute;border-radius:50%}.star{font-size:clamp(60px,18vw,120px);line-height:1;position:absolute;opacity:.8}.word-cloud{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.word-cloud span{border:2px solid currentColor;padding:10px 13px;border-radius:50px;font-weight:800;font-size:15px;transform:rotate(var(--r))}.card{background:#fff;color:#111;border-radius:22px;padding:20px;margin-top:24px;transform:rotate(-2deg);box-shadow:0 15px 40px #0002}.card strong{font-size:24px;display:block}.card p{font-family:Fraunces,Georgia,serif;font-size:16px;line-height:1.48;margin-top:10px}.bigword{font-size:clamp(80px,22vw,150px);line-height:.8;letter-spacing:-8px;font-weight:1000;color:var(--lime);text-shadow:6px 6px 0 #111}.footer{position:absolute;bottom:22px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center;z-index:30}.navbtn{border:1px solid #ffffff55;color:white;background:#1119;border-radius:50px;padding:12px 17px;font-weight:800;cursor:pointer;backdrop-filter:blur(8px)}.dots{font-size:12px;opacity:.75;letter-spacing:2px}.tapzones{position:absolute;inset:50px 0 75px;display:flex;z-index:5}.tapzones button{width:50%;background:transparent;border:0;cursor:pointer}.animate{animation:pop .7s both}@keyframes pop{0%{transform:translateY(25px) scale(.94);opacity:0}70%{transform:translateY(-3px) scale(1.02);opacity:1}100%{transform:translateY(0) scale(1);opacity:1}}@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(8deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}.float{animation:float 4s ease-in-out infinite}.pulse{animation:pulse 2.2s ease-in-out infinite}.emoji{font-size:50px;margin:18px 0}.mini{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;font-weight:800;opacity:.8}.ending{border:2px solid white;border-radius:25px;padding:22px;transform:rotate(2deg)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* MOBILE-FIRST EDITION */
+html,body{width:100%;height:100%;height:100dvh;overscroll-behavior:none}
+body{overflow:hidden;-webkit-text-size-adjust:100%;touch-action:pan-y}
+.deck{width:100%;height:100%;height:100dvh;min-height:100svh}
+.story{width:100%;max-width:480px;height:100%;height:100dvh;min-height:100svh;border-radius:0;box-shadow:none}
+.slide{padding:calc(68px + env(safe-area-inset-top)) 24px calc(88px + env(safe-area-inset-bottom));}
+.top{top:calc(28px + env(safe-area-inset-top));left:20px;right:20px}
+.progress{top:calc(12px + env(safe-area-inset-top));left:12px;right:12px}
+.footer{bottom:calc(14px + env(safe-area-inset-bottom));left:18px;right:18px}
+.navbtn{min-height:44px;padding:12px 16px;font-size:13px}
+.tapzones{inset:calc(55px + env(safe-area-inset-top)) 0 calc(78px + env(safe-area-inset-bottom))}
+.big{font-size:clamp(48px,13vw,86px);letter-spacing:-3px}
+.headline{font-size:clamp(36px,9.5vw,62px);letter-spacing:-2px}
+.sub{font-size:clamp(17px,4.7vw,20px);line-height:1.32}
+.word-cloud span{font-size:clamp(13px,3.8vw,15px);padding:9px 12px}
+.card{padding:18px;border-radius:20px;max-width:100%}
+.emoji{font-size:44px}
+@media(min-width:600px){
+ .deck{height:100dvh}
+ .story{height:min(92dvh,850px);min-height:0;border-radius:28px;box-shadow:0 25px 100px #0009}
+ .slide{padding:75px 28px 85px}
+ .top{top:30px}
+ .progress{top:15px}
+ .footer{bottom:22px}
+ .tapzones{inset:50px 0 75px}
+}
+@media(max-height:680px) and (max-width:480px){
+ .slide{padding-top:calc(58px + env(safe-area-inset-top));padding-bottom:calc(78px + env(safe-area-inset-bottom));}
+ .kicker{font-size:11px;margin-bottom:12px}
+ .big{font-size:clamp(42px,11vw,66px)}
+ .headline{font-size:clamp(32px,8.5vw,48px)}
+ .sub{font-size:16px;margin-top:14px!important}
+ .small{font-size:12px;margin-top:12px!important}
+ .card{margin-top:16px;padding:16px}
+}
+
+.footer{z-index:999;pointer-events:auto}
+.footer button{pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent;position:relative}
+.tapzones{z-index:4}
+
+/* STORY SAFE TYPOGRAPHY: prevent titles and text from being cropped */
+.slide { max-width:100%; overflow-y:auto; overflow-x:hidden; padding-left:clamp(18px,5.5vw,28px)!important; padding-right:clamp(18px,5.5vw,28px)!important; }
+.slide * { max-width:100%; box-sizing:border-box; overflow-wrap:anywhere; }
+.kicker { font-size:clamp(10px,2.9vw,13px)!important; letter-spacing:clamp(1px,0.45vw,2.3px)!important; line-height:1.25!important; }
+.big { font-size:clamp(42px,11vw,76px)!important; line-height:.92!important; letter-spacing:-.055em!important; }
+.headline { font-size:clamp(30px,8.5vw,58px)!important; line-height:1.02!important; letter-spacing:-.045em!important; text-wrap:balance; }
+.bigword { font-size:clamp(58px,16vw,112px)!important; line-height:.9!important; letter-spacing:-.065em!important; text-shadow:clamp(2px,1vw,5px) clamp(2px,1vw,5px) 0 #111!important; }
+.sub { font-size:clamp(16px,4.7vw,20px)!important; line-height:1.35!important; }
+.small { font-size:clamp(11px,3.3vw,15px)!important; line-height:1.4!important; }
+.card strong { font-size:clamp(18px,5.5vw,24px)!important; line-height:1.12!important; }
+.word-cloud span { font-size:clamp(12px,3.7vw,15px)!important; padding:clamp(7px,2.5vw,10px) clamp(9px,3vw,13px)!important; }
+.sticker { max-width:100%; white-space:normal; text-align:center; font-size:clamp(10px,3.2vw,13px)!important; }
+
+</style><style>
+/* Wrapped-inspired visual polish */
+body{background:#090909}
+.story{background:#13002c}
+.slide{padding-left:26px;padding-right:26px}
+.slide[style*="#4b087c"]{background:radial-gradient(circle at 90% 12%,#7d22d7 0,transparent 35%),linear-gradient(145deg,#4b087c 0%,#27004b 60%,#13002c 100%)!important}
+.slide[style*="#9a72ff"]{background:radial-gradient(circle at 85% 15%,#ff54c8 0,transparent 27%),linear-gradient(145deg,#9a72ff,#5b13a6 70%,#240044)!important}
+.slide[style*="#b7ff38"]{background:linear-gradient(140deg,#d5ff4d,#b7ff38 55%,#7ee52b)!important}
+.slide[style*="#ff5db1"]{background:radial-gradient(circle at 85% 15%,#ffd2ed 0,transparent 25%),linear-gradient(145deg,#ff5db1,#ff2b85)!important}
+.slide[style*="#ff8b43"]{background:linear-gradient(145deg,#ffb24e,#ff8b43 55%,#f54d37)!important}
+.slide[style*="#66d9ff"]{background:linear-gradient(145deg,#80efff,#66d9ff 55%,#4b72ff)!important}
+.big,.headline{font-family:Nunito,Arial,sans-serif;font-weight:1000;text-transform:uppercase}
+.kicker{font-family:Nunito,Arial,sans-serif;letter-spacing:1.5px}
+.card{border-radius:26px;box-shadow:0 18px 55px #0003}
+.sticker{font-family:Nunito,Arial,sans-serif;font-weight:1000;box-shadow:4px 5px 0 #111}
+.progress span{height:4px;background:#ffffff44}
+.progress span.active,.progress span.done{background:#fff}
+.footer{font-weight:900}
+</style>
+</head><body><div class="deck"><main class="story" id="story"><div class="progress" id="progress"></div><div class="top"><span>ENGLISH WITH DENISE</span><span>2026 RECAP</span></div>
+
+
+
+
+
+
+
+
+<section class="slide active" style="background:#ff5db1;color:#111">
+<div class="shape float" style="background:var(--lime);width:130px;height:130px;right:-30px;top:100px"></div>
+<div class="shape float" style="background:var(--blue);width:80px;height:80px;left:-15px;bottom:120px;animation-delay:.8s"></div>
+<div class="kicker animate">WELCOME TO YOUR ENGLISH JOURNEY</div>
+<h1 class="big animate" style="animation-delay:.1s">BRUNA</h1>
+<p class="sub animate" style="animation-delay:.2s">Your first chapter with English with Denise. ✨</p>
+<div class="sticker animate" style="animation-delay:.35s;background:var(--lime)">NEW<br>STUDENT<br>2026 🌱</div>
+<div class="star float" style="right:35px;bottom:70px;color:var(--lime)">✦</div></section>
+
+<section class="slide" style="background:#4b087c;color:#fff">
+<div class="kicker">Your first lessons</div><h2 class="headline animate">THE<br>BEGINNING.</h2>
+<div style="display:grid;grid-template-columns:1fr;gap:7px;margin-top:16px;font-size:clamp(15px,4.2vw,19px);font-weight:800">
+<div>1A&nbsp; AMERICAN PRONUNCIATION 🔊</div><div>1C&nbsp; PRONOUNS 🙋</div><div>2A&nbsp; GREETINGS 👋</div><div>2C&nbsp; JENNY AT THE HOTEL 🏨</div><div>3A&nbsp; INTRODUCTIONS 🤝</div><div>3D&nbsp; VERB TO BE ✅</div><div>4A&nbsp; COUNTRIES &amp; NATIONALITIES 🌍</div></div>
+<p class="small animate" style="animation-delay:.15s">Seven lessons, seven new steps. And you started with Janaína! 💜</p></section>
+
+<section class="slide" style="background:#4b087c;color:#fff">
+<div class="kicker">Your first words</div><h2 class="headline animate">FIRST<br>WORDS.</h2>
+<div class="word-cloud"><span style="--r:-3deg">HELLO! 👋</span><span style="--r:2deg">NICE TO MEET YOU 🤝</span><span style="--r:-2deg">I AM… 🙋</span><span style="--r:3deg">WHERE ARE YOU FROM? 🌍</span><span style="--r:-1deg">CAN I HAVE…? 🏨</span></div>
+<div class="sticker animate" style="background:var(--lime);color:#111;margin-top:22px">VOCABULARY UNLOCKED 🔓</div></section>
+
+<section class="slide" style="background:#b7ff38;color:#111">
+<div class="kicker">What you can do now</div><h2 class="headline animate">LOOK<br>AT YOU! 🚀</h2>
+<div class="card animate" style="animation-delay:.15s"><strong>NOW YOU CAN… ✅</strong><p>👋 Greet people and start a conversation<br>🙋 Introduce yourself and other people<br>🔤 Spell your name<br>🏨 Make simple requests with <b>can</b> and <b>have</b><br>🌍 Say where you and other people are from</p></div>
+<div class="sticker animate" style="background:var(--pink)">GREAT START! ⭐</div></section>
+
+<section class="slide" style="background:#66d9ff;color:#111">
+<div class="kicker">Coming in 2027</div><h2 class="headline animate">WHAT'S<br>NEXT? 🎯</h2>
+<div class="card animate" style="animation-delay:.15s"><strong>YOUR NEXT LESSONS 📚</strong><p>📍 This, that, these, those<br>💼 Occupations and personality<br>❓ WH questions: what, where, who…<br>☕ A real conversation at a café!</p></div>
+<div class="sticker animate" style="background:var(--lime)">2027 IS LOADING… ⏳</div></section>
+
+<section class="slide" style="background:#ff8b43;color:#111">
+<div class="kicker">A note from Denise 💌</div><h2 class="headline animate">WELCOME,<br>BRUNA! ✨</h2>
+<div class="card animate" style="animation-delay:.15s"><p>Bruna, you started in November, and I'm so happy you are here! In just a few lessons, you learned to greet people, introduce yourself, and talk about countries and nationalities. This is only the beginning. In 2027, we continue together, one lesson at a time. Keep going! 💖</p></div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:16px;text-align:center">
+<div><div style="font-size:12px;font-weight:700;opacity:.8">Lessons 📚</div><div style="font-size:clamp(22px,6vw,28px);font-weight:900">8</div></div>
+<div><div style="font-size:12px;font-weight:700;opacity:.8">Minutes ⏱️</div><div style="font-size:clamp(22px,6vw,28px);font-weight:900">480</div></div>
+<div><div style="font-size:12px;font-weight:700;opacity:.8">Words 🔓</div><div style="font-size:clamp(22px,6vw,28px);font-weight:900">~420</div></div></div>
+<p class="small" style="margin-top:12px!important;font-size:clamp(9px,2.5vw,11px)!important;line-height:1.35!important;opacity:.72">Lessons until December 23, 2026. Words counted from the EWD A1 material, lessons 1A to 4A. Vocabulary items are explored, not necessarily mastered.</p></section>
+
+<div class="tapzones"><button aria-label="Previous slide" onclick="prev()"></button><button aria-label="Next slide" onclick="next()"></button></div><div class="footer"><button class="navbtn" type="button" data-nav="prev">← BACK</button><span class="dots" id="count">01 / 06</span><button class="navbtn" type="button" data-nav="next">NEXT →</button></div></main></div>
+<script>const slides=[...document.querySelectorAll('.slide')],progress=document.getElementById('progress'),count=document.getElementById('count');let index=0;slides.forEach((_,i)=>{let b=document.createElement('span');if(i===0)b.classList.add('active');progress.appendChild(b)});function show(n){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.classList.toggle('active',i===index);if(i===index)s.querySelectorAll('.animate').forEach(el=>{el.style.animation='none';void el.offsetWidth;el.style.animation=''})});[...progress.children].forEach((p,i)=>p.className=i<index?'done':i===index?'active':'');count.textContent=String(index+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0')}function next(){show(index+1)}function prev(){show(index-1)}
+document.querySelectorAll('[data-nav]').forEach(btn=>{
+ let lastActivation=0;
+ const activate=e=>{e.preventDefault();e.stopPropagation();const now=Date.now();if(now-lastActivation<350)return;lastActivation=now;btn.dataset.nav==='next'?next():prev()};
+ btn.addEventListener('pointerup',activate);
+ btn.addEventListener('click',activate);
+});document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){next()}if(e.key==='ArrowLeft'){prev()}});let startX=0;document.getElementById('story').addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});document.getElementById('story').addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>45)dx<0?next():prev()},{passive:true});</script><script src="/share.js" defer></script>
+</body></html>
