@@ -177,3 +177,38 @@
     document.body.appendChild(a); a.click(); a.remove();
   }
 })();
+
+/* AUTO-FIT: em telas baixas (iPhone com a barra do Safari), reduz o conteúdo do slide até caber, sem rolagem */
+(function () {
+  function wrap(sl) {
+    let w = sl.querySelector(':scope > .ewd-fit');
+    if (w) return w;
+    w = document.createElement('div');
+    w.className = 'ewd-fit';
+    w.style.cssText = 'display:flex;flex-direction:column;width:100%;flex:none';
+    [...sl.childNodes].forEach(n => {
+      if (n.nodeType === 1 && getComputedStyle(n).position === 'absolute') return; // formas decorativas ficam no slide
+      w.appendChild(n);
+    });
+    sl.appendChild(w);
+    return w;
+  }
+  function fitAll() {
+    document.querySelectorAll('.slide').forEach(sl => {
+      const w = wrap(sl);
+      w.style.zoom = '';
+      let z = 1;
+      while (sl.scrollHeight > sl.clientHeight + 2 && z > 0.7) {
+        z = Math.round((z - 0.03) * 100) / 100;
+        w.style.zoom = z;
+      }
+    });
+  }
+  let t;
+  const later = () => { clearTimeout(t); t = setTimeout(fitAll, 120); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fitAll); else fitAll();
+  window.addEventListener('load', fitAll);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+  window.addEventListener('resize', later);
+  window.addEventListener('orientationchange', later);
+})();
