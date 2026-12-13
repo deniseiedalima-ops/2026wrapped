@@ -127,7 +127,7 @@
         if (document.fonts && document.fonts.ready) await document.fonts.ready;
         await renderSlide(slides()[0]).catch(() => {}); // aquecimento: o Safari às vezes erra a 1ª imagem
         const out = [];
-        const all = slides();
+        const all = slides().filter(sl => !sl.classList.contains('ewd-title'));
         for (let i = 0; i < all.length; i++) {
           prog.textContent = `Creating your stories… ${i + 1}/${all.length}`;
           const canvas = await renderSlide(all[i]);
