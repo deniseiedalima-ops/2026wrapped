@@ -212,3 +212,39 @@
   window.addEventListener('resize', later);
   window.addEventListener('orientationchange', later);
 })();
+
+/* MÚSICA DE FUNDO: começa no primeiro toque (o iPhone não deixa tocar sozinha) e tem botão para silenciar.
+   O botão fica na barra do topo, entre "ENGLISH WITH DENISE" e "2026 RECAP". */
+(function () {
+  const story = document.getElementById('story') || document.querySelector('.story');
+  if (!story) return;
+  const st = document.createElement('style');
+  st.textContent = `.ewd-music{width:26px;height:26px;margin:-6px 0;flex:none;border:0;border-radius:50%;background:#ffffffe6;color:#111;font-size:13px;line-height:26px;text-align:center;padding:0;cursor:pointer;box-shadow:0 3px 10px #0004;letter-spacing:0}
+  .ewd-music.float{position:absolute;z-index:1000;top:46px;left:16px;margin:0}
+  .ewd-music.on{animation:ewdbeat 1.6s ease-in-out infinite}@keyframes ewdbeat{50%{transform:scale(1.1)}}
+  .ewd-cap .ewd-music{display:none!important}`;
+  document.head.appendChild(st);
+  const audio = new Audio('/music.mp3');
+  audio.loop = true; audio.preload = 'auto'; audio.volume = 0.45;
+  let muted = false; try { muted = localStorage.getItem('ewd_music_off') === '1'; } catch (e) {}
+  let started = false;
+  const btn = document.createElement('button');
+  btn.className = 'ewd-music'; btn.type = 'button'; btn.setAttribute('aria-label', 'Music on/off');
+  const paint = () => { btn.textContent = muted ? '🔇' : '🔊'; btn.classList.toggle('on', started && !muted && !audio.paused); };
+  const play = () => { if (muted) return; audio.play().then(() => { started = true; paint(); }).catch(() => {}); };
+  ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'mousedown', 'mouseup'].forEach(ev => btn.addEventListener(ev, e => e.stopPropagation()));
+  btn.addEventListener('click', e => {
+    e.stopPropagation(); e.preventDefault();
+    muted = !muted; try { localStorage.setItem('ewd_music_off', muted ? '1' : '0'); } catch (err) {}
+    if (muted) audio.pause(); else play();
+    paint();
+  });
+  const top = story.querySelector('.top');
+  if (top && top.children.length >= 2) top.insertBefore(btn, top.children[1]);
+  else { btn.classList.add('float'); story.appendChild(btn); }
+  paint();
+  const first = () => { if (!started) play(); };
+  ['pointerdown', 'touchstart', 'keydown', 'click'].forEach(ev => document.addEventListener(ev, first, { capture: true, passive: true }));
+  document.addEventListener('visibilitychange', () => { if (document.hidden) audio.pause(); else if (started && !muted) audio.play().catch(() => {}); paint(); });
+  audio.addEventListener('play', paint); audio.addEventListener('pause', paint);
+})();
