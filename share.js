@@ -224,7 +224,7 @@
   .ewd-music.on{animation:ewdbeat 1.6s ease-in-out infinite}@keyframes ewdbeat{50%{transform:scale(1.1)}}
   .ewd-cap .ewd-music{display:none!important}`;
   document.head.appendChild(st);
-  const audio = new Audio('/music-v2.mp3');
+  const audio = new Audio('/music-v3.mp3');
   audio.loop = true; audio.preload = 'auto'; audio.volume = 0.45;
   let muted = false; try { muted = localStorage.getItem('ewd_music_off') === '1'; } catch (e) {}
   let started = false;
